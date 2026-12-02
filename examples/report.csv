@@ -1,0 +1,13 @@
+url,rule,status,evidence_json
+https://example.test/,title,PASS,"{""count"":1,""values"":[""Example audit page""]}"
+https://example.test/,description,PASS,"{""count"":1,""values"":[""Synthetic example for the offline audit tool.""]}"
+https://example.test/,h1,PASS,"{""count"":1,""values"":[""Example audit page""]}"
+https://example.test/,canonical,PASS,"{""declared"":[""https://example.test/""],""resolved"":[""https://example.test/""],""expected"":""https://example.test/""}"
+https://example.test/,meta_indexability,PASS,"{""blocking_directives"":[],""scope"":""HTML meta only; not HTTP headers or actual index status""}"
+https://example.test/,jsonld_syntax,PASS,"{""blocks"":1,""invalid_blocks"":[],""scope"":""syntax only, not schema validity or rich-result eligibility""}"
+https://example.test/,image_alt,PASS,"{""images"":1,""missing_alt_attribute"":0,""scope"":""empty alt may be appropriate; quality not assessed""}"
+https://example.test/,sitemap_membership,PASS,"{""listed"":true}"
+https://example.test/,internal_link_evidence,NA,"{""distinct_internal_urls"":0,""in_manifest"":0,""captured_404_410"":[],""other_non_200"":[],""unobserved"":[],""scope"":""Exact same-origin HTML anchors only; absent evidence is not a broken link. Redirected links with a captured final 200 are not classified as broken. No requests made.""}"
+https://example.test/,http_status,PASS,"{""status"":200,""final_url"":""https://example.test/"",""observed_at"":""2026-12-02T00:00:00Z""}"
+https://example.test/,redirects,PASS,"{""count"":0,""chain"":[],""scope"":""Expected canonical URL should normally resolve directly; redirects may be intentional""}"
+https://example.test/,http_indexability,PASS,"{""x_robots_tag"":[],""scope"":""Captured header values only; not actual index status""}"

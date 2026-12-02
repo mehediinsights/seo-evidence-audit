@@ -1,0 +1,13 @@
+{
+  "format": "seo-evidence-http-v1",
+  "observations": [
+    {
+      "url": "https://example.test/",
+      "observed_at": "2026-12-02T00:00:00Z",
+      "status": 200,
+      "final_url": "https://example.test/",
+      "redirects": [],
+      "headers": {"x-robots-tag": []}
+    }
+  ]
+}

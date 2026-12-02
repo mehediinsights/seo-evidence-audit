@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+/live-validation-*/
+/validation-data/
+/report.json
+/report.csv

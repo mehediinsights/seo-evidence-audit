@@ -1,0 +1,141 @@
+{
+  "tool": "SEO Evidence Audit",
+  "version": "0.2.1",
+  "mode": "offline static HTML and optional captured HTTP observations",
+  "pages_checked": 1,
+  "summary": {
+    "NA": 1,
+    "PASS": 11
+  },
+  "pages": [
+    {
+      "url": "https://example.test/",
+      "checks": [
+        {
+          "rule": "title",
+          "status": "PASS",
+          "evidence": {
+            "count": 1,
+            "values": [
+              "Example audit page"
+            ]
+          }
+        },
+        {
+          "rule": "description",
+          "status": "PASS",
+          "evidence": {
+            "count": 1,
+            "values": [
+              "Synthetic example for the offline audit tool."
+            ]
+          }
+        },
+        {
+          "rule": "h1",
+          "status": "PASS",
+          "evidence": {
+            "count": 1,
+            "values": [
+              "Example audit page"
+            ]
+          }
+        },
+        {
+          "rule": "canonical",
+          "status": "PASS",
+          "evidence": {
+            "declared": [
+              "https://example.test/"
+            ],
+            "resolved": [
+              "https://example.test/"
+            ],
+            "expected": "https://example.test/"
+          }
+        },
+        {
+          "rule": "meta_indexability",
+          "status": "PASS",
+          "evidence": {
+            "blocking_directives": [],
+            "scope": "HTML meta only; not HTTP headers or actual index status"
+          }
+        },
+        {
+          "rule": "jsonld_syntax",
+          "status": "PASS",
+          "evidence": {
+            "blocks": 1,
+            "invalid_blocks": [],
+            "scope": "syntax only, not schema validity or rich-result eligibility"
+          }
+        },
+        {
+          "rule": "image_alt",
+          "status": "PASS",
+          "evidence": {
+            "images": 1,
+            "missing_alt_attribute": 0,
+            "scope": "empty alt may be appropriate; quality not assessed"
+          }
+        },
+        {
+          "rule": "sitemap_membership",
+          "status": "PASS",
+          "evidence": {
+            "listed": true
+          }
+        },
+        {
+          "rule": "internal_link_evidence",
+          "status": "NA",
+          "evidence": {
+            "distinct_internal_urls": 0,
+            "in_manifest": 0,
+            "captured_404_410": [],
+            "other_non_200": [],
+            "unobserved": [],
+            "scope": "Exact same-origin HTML anchors only; absent evidence is not a broken link. Redirected links with a captured final 200 are not classified as broken. No requests made."
+          }
+        },
+        {
+          "rule": "http_status",
+          "status": "PASS",
+          "evidence": {
+            "status": 200,
+            "final_url": "https://example.test/",
+            "observed_at": "2026-12-02T00:00:00Z"
+          }
+        },
+        {
+          "rule": "redirects",
+          "status": "PASS",
+          "evidence": {
+            "count": 0,
+            "chain": [],
+            "scope": "Expected canonical URL should normally resolve directly; redirects may be intentional"
+          }
+        },
+        {
+          "rule": "http_indexability",
+          "status": "PASS",
+          "evidence": {
+            "x_robots_tag": [],
+            "scope": "Captured header values only; not actual index status"
+          }
+        }
+      ],
+      "observations": {
+        "title": "Example audit page",
+        "description": "Synthetic example for the offline audit tool.",
+        "anchor_count": 0
+      }
+    }
+  ],
+  "limitations": [
+    "No network requests or browser rendering.",
+    "HTTP checks assess supplied observations only, not current live responses. No robots.txt, actual index, performance, accessibility or AI citation verification.",
+    "REVIEW is a human-review candidate, not necessarily an SEO defect."
+  ]
+}
